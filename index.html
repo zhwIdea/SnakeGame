@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<title>VN - 贪吃蛇小游戏</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="header">
+		<h1><span class="neon">贪吃蛇小游戏-VN</span></h1>
+		<div class="stats">
+			<div class="card"><div class="label">分数</div><div id="score" class="value">0</div></div>
+			<div class="card"><div class="label">最高分</div><div id="best" class="value">0</div></div>
+			<div class="card"><div class="label">等级</div><div id="level" class="value">1</div></div>
+		</div>
+	</header>
+
+	<main class="board-wrap">
+		<canvas id="board" width="480" height="360" aria-label="游戏画布" role="img"></canvas>
+		<div id="overlay" class="overlay">
+			<div class="center">
+				<h2 id="overlay-title">准备开始</h2>
+				<p id="overlay-sub">按空格键或点击按钮开始游戏</p>
+				<button id="btnStart" class="btn primary">开始游戏</button>
+			</div>
+		</div>
+	</main>
+
+	<footer class="toolbar">
+		<div class="controls">
+			<button id="btnPause" class="btn">暂停</button>
+			<button id="btnRestart" class="btn">重新开始</button>
+		</div>
+		<div class="right">
+			<label class="speed">速度：
+				<select id="speed">
+					<option value="260">慢</option>
+					<option value="200" selected>普通</option>
+					<option value="140">快</option>
+					<option value="120">较快</option>
+				</select>
+			</label>
+		</div>
+	</footer>
+
+	<div class="dpad" aria-label="方向控制">
+		<div class="row">
+			<button id="btnUp" class="btn square">↑</button>
+		</div>
+		<div class="row">
+			<button id="btnLeft" class="btn square">←</button>
+			<button id="btnDown" class="btn square">↓</button>
+			<button id="btnRight" class="btn square">→</button>
+		</div>
+	</div>
+
+	<div class="help">
+		使用方向键或WASD/下方按钮控制移动 ｜ 空格暂停/继续
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html> 
